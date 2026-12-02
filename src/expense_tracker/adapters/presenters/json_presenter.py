@@ -13,8 +13,6 @@ from expense_tracker.application.dto import (
     SetBudgetOutput,
 )
 
-DEFAULT_OWNER_NAME = "Mishael Manrrique Taboada"
-
 
 def _format_decimal(value: Decimal | None) -> str | None:
     """Format a Decimal as a 2-decimal string, or return None."""
@@ -24,7 +22,7 @@ def _format_decimal(value: Decimal | None) -> str | None:
 class JsonPresenter:
     """Presenter serializing application DTOs to formatted JSON strings."""
 
-    def __init__(self, owner_name: str = DEFAULT_OWNER_NAME) -> None:
+    def __init__(self, owner_name: str) -> None:
         self._owner_name = owner_name
 
     def _dumps(self, payload: dict[str, Any]) -> str:

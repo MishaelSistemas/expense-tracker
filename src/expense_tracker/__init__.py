@@ -1,2 +1,1 @@
-def main() -> None:
-    print("Hello from expense-tracker!")
+"""Personal expense tracker built with Clean Architecture."""
